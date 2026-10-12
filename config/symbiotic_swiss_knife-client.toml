@@ -1,0 +1,3 @@
+#Should debug information about the short ID, block ID and tags be shown for no block found?
+isDebugNoBlockFound = false
+
