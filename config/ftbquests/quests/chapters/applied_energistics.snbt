@@ -819,6 +819,7 @@
 				"425E1BEB523CCFC3"
 			]
 			id: "61CE18611B7288EB"
+			subtitle: "The beating heart of the network"
 			tasks: [{
 				id: "4C004F6A7F3B76A0"
 				item: "ae2:controller"
@@ -1232,5 +1233,5 @@
 			y: 1.5d
 		}
 	]
-	title: "Applied Energistics"
+	title: "Applied Energistics 2"
 }

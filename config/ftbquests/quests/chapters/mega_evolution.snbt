@@ -601,17 +601,6 @@
 			x: -10.5d
 			y: -16.87d
 		}
-		{
-			id: "62E455BACF1AFCF6"
-			tasks: [{
-				id: "629F4339C108BCDA"
-				item: "minecraft:oak_log"
-				type: "item"
-			}]
-			title: "IV Circuit"
-			x: -24.0d
-			y: 14.0d
-		}
 	]
 	title: "Mega Evolution (LuV Tier)"
 }

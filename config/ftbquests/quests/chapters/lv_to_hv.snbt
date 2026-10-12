@@ -9,34 +9,755 @@
 	quests: [
 		{
 			id: "0485D86482433C3D"
+			shape: "gear"
+			size: 2.5d
 			tasks: [{
+				count: 8L
 				id: "462850EAF94DF421"
 				item: "gtceu:basic_electronic_circuit"
 				type: "item"
 			}]
-			x: -4.0d
-			y: 0.0d
+			x: -15.0d
+			y: -15.5d
 		}
 		{
-			id: "7BF8F67FDB46C16D"
+			dependencies: ["0485D86482433C3D"]
+			id: "242F490B6A3AADAF"
+			size: 1.15d
 			tasks: [{
-				id: "0C0DA1B43A35CC01"
+				id: "514FB49D79109BBB"
+				title: "How does Energy work?"
+				type: "checkmark"
+			}]
+			x: -17.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["0485D86482433C3D"]
+			id: "29D7958A45D3573F"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "7D41ECBD8F4BFB3F"
+				item: "gtceu:lv_super_chest"
+				type: "item"
+			}]
+			x: -17.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["7EF6185AD162526F"]
+			id: "1A5614025147A5AA"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "41B647E7AFDBB485"
+				item: "gtceu:lv_extractor"
+				type: "item"
+			}]
+			x: -17.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["1A5614025147A5AA"]
+			id: "5C7272D18B258741"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "19F42356C08F5BF6"
+				item: "gtceu:lv_fluid_solidifier"
+				type: "item"
+			}]
+			x: -17.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0485D86482433C3D"]
+			id: "61FD0E6FD5BCAABA"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "55AADE3878C956E4"
+				item: "gtceu:lv_electric_motor"
+				type: "item"
+			}]
+			x: -12.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["61FD0E6FD5BCAABA"]
+			id: "4637E8F6FBCB5D9D"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "1CD025242D4A55A2"
+				item: "gtceu:lv_mixer"
+				type: "item"
+			}]
+			x: -15.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["61FD0E6FD5BCAABA"]
+			id: "57555DAC588E45B1"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "45C9DB09D19FE330"
+				item: "gtceu:lv_centrifuge"
+				type: "item"
+			}]
+			x: -12.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["61FD0E6FD5BCAABA"]
+			id: "7EF6185AD162526F"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "40C774757D17F68A"
+				item: "gtceu:lv_electric_pump"
+				type: "item"
+			}]
+			x: -15.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["0485D86482433C3D"]
+			id: "2BE88ECBA78ECDCA"
+			size: 1.15d
+			tasks: [{
+				id: "3F570B8DE2B4D72B"
+				title: "Machine Side Configs"
+				type: "checkmark"
+			}]
+			x: -17.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["61FD0E6FD5BCAABA"]
+			id: "23ECE4A126734FEA"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "3039618A1BBFEF81"
+				item: "gtceu:lv_wiremill"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["61FD0E6FD5BCAABA"]
+			id: "7ED454D171844F0F"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "182529AD4113867A"
+				item: "gtceu:lv_bender"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["23ECE4A126734FEA"]
+			id: "7A5B80635BAAF240"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "37D4CDCE78D58A3B"
+				item: "gtceu:lv_conveyor_module"
+				type: "item"
+			}]
+			x: -7.5d
+			y: -15.5d
+		}
+		{
+			dependencies: [
+				"7A5B80635BAAF240"
+				"7ED454D171844F0F"
+			]
+			id: "645FF5AC2E7600AE"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "123CF386F229784D"
+				item: "gtceu:lv_assembler"
+				type: "item"
+			}]
+			x: -7.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["645FF5AC2E7600AE"]
+			id: "52BBE1E099111DB6"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "3EBD7EED2A654718"
+				item: "gtceu:lv_energy_input_hatch"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["61FD0E6FD5BCAABA"]
+			id: "6C3E9B31BA5216A6"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "7801E62A239B57B0"
+				item: "gtceu:lv_lathe"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["61FD0E6FD5BCAABA"]
+			id: "40C6A4C6F331A0E7"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "3989290F401E732C"
+				item: "gtceu:lv_macerator"
+				type: "item"
+			}]
+			x: -12.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["52BBE1E099111DB6"]
+			id: "3AD65DDEE109FC70"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "3883663D41A7B52D"
+				item: "gtceu:cupronickel_coil_block"
+				type: "item"
+			}]
+			x: -7.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3AD65DDEE109FC70"]
+			id: "58D4163BACEDCA35"
+			shape: "gear"
+			size: 2.5d
+			tasks: [{
+				id: "0DEF1FEC5F384A60"
+				item: "gtceu:electric_blast_furnace"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["40C6A4C6F331A0E7"]
+			id: "730F1F9F1BB3552D"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "7BBC9C1E2004DD6B"
+				item: "gtceu:lv_ore_washer"
+				type: "item"
+			}]
+			x: -15.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["730F1F9F1BB3552D"]
+			id: "3971A19E5318441C"
+			size: 1.15d
+			tasks: [{
+				id: "15C111DC001E14C9"
+				title: "Ore Production / Processing Multiblocks"
+				type: "checkmark"
+			}]
+			title: "Ore Processing"
+			x: -12.5d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"0C16FC7BDBFA6009"
+				"4DBC34E1AC227780"
+			]
+			id: "737AEF3EE3609734"
+			size: 1.15d
+			tasks: [{
+				id: "28F6BA8287F2F0A6"
+				title: "electric ore factory"
+				type: "checkmark"
+			}]
+			x: -17.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3971A19E5318441C"]
+			id: "0C16FC7BDBFA6009"
+			size: 1.15d
+			tasks: [{
+				id: "361C7DCD6030F57D"
+				title: "Basic Mining Rig"
+				type: "checkmark"
+			}]
+			x: -15.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["36A8BB26109C886B"]
+			id: "4DBC34E1AC227780"
+			size: 1.15d
+			tasks: [{
+				id: "622D33B83D38F642"
+				title: "Geode Sifter"
+				type: "checkmark"
+			}]
+			x: -17.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["730F1F9F1BB3552D"]
+			id: "36A8BB26109C886B"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "363325E15E4ECF2E"
+				item: "gtceu:lv_cutter"
+				type: "item"
+			}]
+			x: -15.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["58D4163BACEDCA35"]
+			id: "368F6044A7218F53"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "3DAA4FE908273D40"
+				item: "gtceu:aluminium_ingot"
+				type: "item"
+			}]
+			x: -7.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["58D4163BACEDCA35"]
+			id: "50DB38EA14E776BD"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "7A83000B2EAF31DC"
+				item: "gtceu:silicon_boule"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["368F6044A7218F53"]
+			id: "42B8B459282CF872"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "1A380B674714AF5A"
+				item: "gtceu:mv_machine_hull"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["694D12CB50E1DF58"]
+			id: "76D78534B151C09C"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "240FC9755B2EAA47"
+				item: "gtceu:mv_laser_engraver"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["50DB38EA14E776BD"]
+			id: "4208D95D7E1008D9"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "4D4D0220E31300EB"
+				item: "gtceu:silicon_wafer"
+				type: "item"
+			}]
+			x: -7.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["76D78534B151C09C"]
+			hide_dependency_lines: true
+			id: "505FFBD9FFE27053"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "3F2B56000C62ABAE"
+				item: "gtceu:ulpic_chip"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["76D78534B151C09C"]
+			id: "6C2D715789BC9167"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "237625B1B2C6F414"
+				item: "gtceu:ram_chip"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["76D78534B151C09C"]
+			id: "2C904A34863CD454"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "61719000F2600710"
+				item: "gtceu:ilc_chip"
+				type: "item"
+			}]
+			x: -7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["58D4163BACEDCA35"]
+			id: "4A4AA486A299FE34"
+			size: 1.15d
+			tasks: [{
+				id: "4C6308A7CBF3487E"
+				title: "MV Superconductor"
+				type: "checkmark"
+			}]
+			x: -12.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["4208D95D7E1008D9"]
+			id: "694D12CB50E1DF58"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "735C902C60BCC4D0"
+				item: "gtceu:mv_cutter"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"7212AF7334551143"
+				"47FF587DE683CC1D"
+			]
+			id: "71641F58BC26DFA8"
+			shape: "gear"
+			size: 2.5d
+			tasks: [{
+				id: "179BF68B94F06B8B"
 				item: "gtceu:good_electronic_circuit"
 				type: "item"
 			}]
-			x: 3.5d
-			y: 0.0d
+			x: -10.0d
+			y: -5.5d
 		}
 		{
-			id: "6D7092FFE7A68A84"
+			dependencies: ["737AEF3EE3609734"]
+			id: "6E89D320D4981D19"
+			shape: "square"
+			size: 1.15d
+			tasks: [
+				{
+					id: "4D3F2552662934E7"
+					item: "gtceu:gallium_arsenide_dust"
+					type: "item"
+				}
+				{
+					id: "197B66AC03371068"
+					item: "gtceu:realgar_dust"
+					type: "item"
+				}
+				{
+					id: "3648EF297D9A3FA2"
+					item: "gtceu:sphalerite_dust"
+					type: "item"
+				}
+			]
+			x: -15.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5A0EE6FBBC152129"]
+			id: "7212AF7334551143"
+			shape: "square"
+			size: 1.15d
 			tasks: [{
-				id: "5209D8F326B2E2C9"
+				id: "64C0FEC39E4B300A"
+				item: "gtceu:phenolic_printed_circuit_board"
+				type: "item"
+			}]
+			x: -12.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6E89D320D4981D19"]
+			id: "47FF587DE683CC1D"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "4B2DEF23817AAC4F"
+				item: "gtceu:diode"
+				type: "item"
+			}]
+			x: -12.5d
+			y: -5.5d
+		}
+		{
+			id: "5A0EE6FBBC152129"
+			size: 1.15d
+			tasks: [{
+				id: "0AF290BA798A9BBF"
+				title: "Complete either Iron III Chloride or Sodium Persulfate"
+				type: "checkmark"
+			}]
+			x: -12.5d
+			y: -0.575d
+		}
+		{
+			dependencies: ["71641F58BC26DFA8"]
+			id: "3DE5FBA1261C9A10"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "1E54538A013F1F00"
+				item: "gtceu:lv_circuit_assembler"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["42B8B459282CF872"]
+			id: "2F9C8FF790AAEAC6"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "79563F3279472DDD"
+				item: "gtceu:pyrolyse_oven"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["42B8B459282CF872"]
+			id: "554C0CBE7772B13E"
+			size: 1.15d
+			tasks: [{
+				id: "564021C86A659839"
+				title: "Improved Processing Lines"
+				type: "checkmark"
+			}]
+			x: -6.5d
+			y: -9.5d
+		}
+		{
+			dependencies: [
+				"42B8B459282CF872"
+				"505FFBD9FFE27053"
+			]
+			id: "0BB15296926DE883"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "31879F76F076558F"
+				item: "gtceu:mv_energy_input_hatch"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"457AFA2EEDA8DD7A"
+				"0BB15296926DE883"
+			]
+			id: "78E955E8806C3FAF"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "5521FBFF46AF4E4D"
+				item: "gtceu:hot_kanthal_ingot"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["42B8B459282CF872"]
+			id: "457AFA2EEDA8DD7A"
+			size: 1.15d
+			tasks: [{
+				id: "6C7982FA09F4D9AB"
+				title: "Tier Overclocking in Multiblocks?"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["78E955E8806C3FAF"]
+			id: "6EE3CD3572E38C10"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "6C818B06482FCE05"
+				item: "gtceu:kanthal_ingot"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0888112E5FAFBCE6"]
+			id: "6CD6C9173B10AE86"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "3189BD4578FFC96A"
+				item: "gtceu:kanthal_coil_block"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6CD6C9173B10AE86"]
+			id: "55F47B4EBA7B13DA"
+			size: 1.15d
+			tasks: [{
+				id: "1F5C5CF42082A069"
+				title: "go read about coil bonuses"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2C904A34863CD454"]
+			id: "724850F0D020FEB8"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "5C53EB9DE8CB2470"
+				item: "gtceu:basic_integrated_circuit"
+				type: "item"
+			}]
+			x: -7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"724850F0D020FEB8"
+				"3DE5FBA1261C9A10"
+			]
+			id: "469482F5F4B2A43D"
+			size: 1.15d
+			tasks: [{
+				id: "393EF16EFF2FEE59"
+				title: "Cheaper Circuits?"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6EE3CD3572E38C10"]
+			id: "0888112E5FAFBCE6"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "39DD7484580492FC"
+				item: "gtceu:mv_assembler"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6CD6C9173B10AE86"]
+			id: "45CC5949C32F2A5F"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "39FD97CFA09296E7"
+				item: "gtceu:silicon_ingot"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["45CC5949C32F2A5F"]
+			id: "158F598AEB714331"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "5FE7BBB64250A4B4"
+				item: "gtceu:transistor"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 2.5d
+		}
+		{
+			id: "363E4E72DA4AC244"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "379E4E7C114F0F5A"
+				item: "gtceu:annealed_copper_ingot"
+				type: "item"
+			}]
+			x: -12.649999999999999d
+			y: 2.3d
+		}
+		{
+			dependencies: [
+				"363E4E72DA4AC244"
+				"158F598AEB714331"
+				"469482F5F4B2A43D"
+				"6C2D715789BC9167"
+			]
+			id: "5F71C8E3713D7B3C"
+			shape: "gear"
+			size: 2.5d
+			tasks: [{
+				id: "2060BF04FFB0A5A6"
 				item: "gtceu:advanced_integrated_circuit"
 				type: "item"
 			}]
-			x: 10.0d
-			y: 0.0d
+			x: -10.0d
+			y: 2.5d
 		}
 	]
-	title: "LV to HV (Release 2)"
+	title: "Industrial Revolution (Release 2)"
 }

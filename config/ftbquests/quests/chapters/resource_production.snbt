@@ -1,0 +1,64 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "resource_production"
+	group: "7156C6E5515A225A"
+	id: "72F7AE856A3BBC0E"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "46DED217AF0F8637"
+			tasks: [{
+				id: "650F40C9E7238E00"
+				title: "Crop Breeding"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			id: "53C0B87C301FD7E6"
+			tasks: [{
+				id: "3CF719BE3D78FEC0"
+				title: "maybe mystical bussies?"
+				type: "checkmark"
+			}]
+			title: "maybe mystical buddies"
+			x: -2.5d
+			y: -5.5d
+		}
+		{
+			id: "3B0AF17567177C6A"
+			tasks: [{
+				id: "3E9AABEA7BF390B7"
+				title: "geode processing"
+				type: "checkmark"
+			}]
+			x: -6.5d
+			y: -4.0d
+		}
+		{
+			id: "3BA49BEE6F1B12B0"
+			tasks: [{
+				id: "4A8EB5A7E5471872"
+				title: "upper crust magma mining"
+				type: "checkmark"
+			}]
+			title: "magma processing"
+			x: -10.0d
+			y: -4.0d
+		}
+		{
+			id: "0F6FC4F953C967BA"
+			tasks: [{
+				id: "2A137D362C4565A4"
+				title: "oceanic harvesting"
+				type: "checkmark"
+			}]
+			x: -13.5d
+			y: -4.0d
+		}
+	]
+	title: "Resource Production"
+}

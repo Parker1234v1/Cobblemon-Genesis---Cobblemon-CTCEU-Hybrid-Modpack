@@ -3,18 +3,803 @@
 	default_quest_shape: ""
 	filename: "steam"
 	group: "7156C6E5515A225A"
+	icon: "minecraft:cobblestone"
 	id: "0E39B83C0BCE7DDB"
 	order_index: 0
 	quest_links: [ ]
-	quests: [{
-		id: "6EC5A44881263D6D"
-		tasks: [{
-			id: "1987593D7A041AC0"
-			item: "gtceu:bronze_ingot"
-			type: "item"
-		}]
-		x: -5.0d
-		y: -1.0d
-	}]
-	title: "Steam (Release 1)"
+	quests: [
+		{
+			dependencies: ["657EB5123F793136"]
+			icon: "minecraft:bucket"
+			id: "4E46E9127B25C627"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "252B6155E8C3BBD4"
+				title: "Processing Lines"
+				type: "checkmark"
+			}]
+			x: -19.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["657EB5123F793136"]
+			icon: "minecraft:iron_ore"
+			id: "720E094957964469"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "6E1AD8A93C197FEF"
+				title: "Gregtech Ore Generation"
+				type: "checkmark"
+			}]
+			x: -19.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["657EB5123F793136"]
+			description: [
+				"Gregtech Tools are required to progress. "
+				""
+				"They can be used in crafting recipes to create items, or to create other tools. "
+				""
+				"They also have other uses that allow you to change things with wires, machines and pipes. "
+				""
+				""
+				"{@pagebreak}"
+				"The Wrench can be used to rotate Machines and Hatches by shift + right clicking the way you want the item to rotate."
+				""
+				"It also acts as a wrench for Create and AE2, and can be used to break machines like a pickaxe. "
+				""
+				""
+				"The File is just used in crafting recipes. "
+				""
+				""
+				"The Saw is also just used in crafting recipes, but you get 6 planks from each log instead of 4. "
+			]
+			icon: {
+				Count: 1
+				id: "gtceu:iron_hammer"
+				tag: {
+					Damage: 0
+					DisallowContainerItem: 0b
+					GT.Behaviours: { }
+					GT.Tool: {
+						DefaultEnchantments: [ ]
+						HarvestLevel: 2
+						MaxDamage: 255
+						ToolSpeed: 6.0f
+					}
+					HideFlags: 2
+				}
+			}
+			id: "3B9412140D39A1ED"
+			shape: "square"
+			size: 1.15d
+			subtitle: "The Cornerstone of every GT pack."
+			tasks: [
+				{
+					id: "742BD2643044B4E0"
+					item: {
+						Count: 1
+						id: "gtceu:iron_wrench"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: {
+								Mode: 2b
+							}
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								HarvestLevel: 2
+								MaxDamage: 255
+								ToolSpeed: 6.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "614BDCB7B9A57464"
+					item: {
+						Count: 1
+						id: "gtceu:iron_file"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								MaxDamage: 255
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1728FBD410CAF2DB"
+					item: {
+						Count: 1
+						id: "gtceu:iron_saw"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: {
+								HarvestIce: 1b
+							}
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								MaxDamage: 255
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Basic Gregtech Tools"
+			x: -16.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["3B9412140D39A1ED"]
+			id: "714B4447A3F8608B"
+			shape: "square"
+			size: 1.15d
+			tasks: [
+				{
+					id: "70C3650CE18245FD"
+					item: {
+						Count: 1
+						id: "gtceu:iron_screwdriver"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								MaxDamage: 255
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "01ED5D5124499BE0"
+					item: {
+						Count: 1
+						id: "gtceu:wood_mallet"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								MaxDamage: 127
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0272C32A1AC5CC36"
+					item: {
+						Count: 1
+						id: "gtceu:iron_mortar"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								MaxDamage: 255
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "569689A12A0CBBA5"
+					item: {
+						Count: 1
+						id: "gtceu:iron_knife"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								AttackDamage: 2.0f
+								AttackSpeed: 3.0f
+								DefaultEnchantments: [ ]
+								MaxDamage: 255
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "535AAA3055B5FED0"
+					item: {
+						Count: 1
+						id: "gtceu:iron_scythe"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: {
+								AoEColumn: 2
+								AoELayer: 2
+								AoERow: 2
+								MaxAoEColumn: 2
+								MaxAoELayer: 2
+								MaxAoERow: 2
+							}
+							GT.Tool: {
+								AttackDamage: 7.0f
+								AttackSpeed: -3.0f
+								DefaultEnchantments: [ ]
+								HarvestLevel: 2
+								MaxDamage: 767
+								ToolSpeed: 6.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2E64710254A36175"
+					item: {
+						Count: 1
+						id: "gtceu:iron_crowbar"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								HarvestLevel: 2
+								MaxDamage: 255
+								ToolSpeed: 6.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6FCAC32CB10F1D91"
+					item: {
+						Count: 1
+						id: "gtceu:rubber_plunger"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								MaxDamage: 255
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "More Gregtech Tools"
+			x: -19.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["657EB5123F793136"]
+			id: "037657BBDA5C2C63"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "67D1E2EBE6D25B1E"
+				item: "minecraft:chest"
+				type: "item"
+			}]
+			title: "Early game storage options"
+			x: -19.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["657EB5123F793136"]
+			id: "0E05CB33A41668A7"
+			size: 1.15d
+			subtitle: "A bit bigger than a singleblock machine. "
+			tasks: [{
+				id: "3A8565F35EE34C46"
+				title: "What are Multiblocks?>"
+				type: "checkmark"
+			}]
+			title: "Your first Multiblocks"
+			x: -14.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["0E05CB33A41668A7"]
+			id: "4507EF8CDBFA243E"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "1F19FD949E7D87E2"
+				item: "gtceu:coke_oven"
+				type: "item"
+			}]
+			x: -14.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["4507EF8CDBFA243E"]
+			id: "4CA984EC58E072EA"
+			size: 1.15d
+			tasks: [{
+				id: "03923FDA0C1D2BB5"
+				title: "Large Farm"
+				type: "checkmark"
+			}]
+			x: -14.0d
+			y: -14.5d
+		}
+		{
+			dependencies: ["4507EF8CDBFA243E"]
+			id: "183F7ED4C98DE084"
+			size: 1.15d
+			tasks: [{
+				id: "574DC6EE8BE47226"
+				title: "large barrel"
+				type: "checkmark"
+			}]
+			x: -16.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["0E05CB33A41668A7"]
+			id: "0917A47E3EC07410"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "1880D04DDC060A6E"
+				item: "gtceu:terminal"
+				type: "item"
+			}]
+			title: "Auto Completing Multiblocks?"
+			x: -11.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["657EB5123F793136"]
+			icon: "minecraft:diamond"
+			id: "63DB71E710293B8F"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "4392C59909037969"
+				title: "Useful Earlygame Resources"
+				type: "checkmark"
+			}]
+			title: "Resource Generation Options"
+			x: -14.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["4507EF8CDBFA243E"]
+			id: "47D37073220AE941"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "44BD016FE4BDF8E6"
+				item: "gtceu:sticky_resin"
+				type: "item"
+			}]
+			x: -11.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["47D37073220AE941"]
+			id: "200D8C498A7163F8"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "7F4F4D6B1C41C01A"
+				item: "gtceu:glue_bucket"
+				type: "item"
+			}]
+			x: -11.5d
+			y: -14.5d
+		}
+		{
+			dependencies: ["657EB5123F793136"]
+			icon: "create:wrench"
+			id: "54EB5F903E0D0674"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "4C864F405A3A0402"
+				title: "Create?"
+				type: "checkmark"
+			}]
+			x: -16.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["54EB5F903E0D0674"]
+			id: "29D874801AEDB7CC"
+			size: 1.15d
+			tasks: [{
+				id: "567BF484CB660B84"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			x: -16.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["54EB5F903E0D0674"]
+			id: "3A013446884C9B65"
+			size: 1.15d
+			tasks: [{
+				id: "14146BE54750BBA0"
+				title: "Contraptions?"
+				type: "checkmark"
+			}]
+			x: -14.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["54EB5F903E0D0674"]
+			description: [
+				"There are a few ways to make alloys."
+				""
+				"The two you can use right now are Create Mixing, which yields more per recipe but takes longer, or just crafting some dusts together which is quicker but yields less.  "
+			]
+			id: "17EF01845F802288"
+			size: 1.15d
+			subtitle: "Alloys are metals created from mixing other metals. "
+			tasks: [
+				{
+					id: "6851A7DE1D47B33A"
+					title: "Creating Alloys?"
+					type: "checkmark"
+				}
+				{
+					id: "6568B72B0300AE14"
+					item: "gtceu:brass_dust"
+					type: "item"
+				}
+				{
+					id: "356835BC80DB5CAB"
+					item: "gtceu:bronze_dust"
+					type: "item"
+				}
+				{
+					id: "510C187C82C2205A"
+					item: "gtceu:invar_dust"
+					type: "item"
+				}
+			]
+			title: "Alloys?"
+			x: -14.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["17EF01845F802288"]
+			id: "0220E3907568C687"
+			shape: "square"
+			size: 1.15d
+			subtitle: "This is an alloy made of Nickel and Iron"
+			tasks: [{
+				id: "13D8299915768048"
+				item: "gtceu:invar_ingot"
+				type: "item"
+			}]
+			x: -11.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["17EF01845F802288"]
+			id: "1B27A2A305257C95"
+			size: 1.15d
+			tasks: [{
+				id: "497A5F1F65F85072"
+				title: "soul infused ingot"
+				type: "checkmark"
+			}]
+			title: "Soul Infused Ingot"
+			x: -11.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1B27A2A305257C95"]
+			id: "6139AA00DAF296B0"
+			size: 1.15d
+			tasks: [{
+				id: "2557D5FF9552DCFC"
+				title: "Superconductors?"
+				type: "checkmark"
+			}]
+			x: -11.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1AFC299E2CB32E60"]
+			id: "2CDF4F73A340796B"
+			size: 1.15d
+			tasks: [{
+				id: "2118B73D2ADD79D4"
+				item: "gtceu:lp_steam_solid_boiler"
+				type: "item"
+			}]
+			title: "Basic Steam Production"
+			x: -9.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["2CDF4F73A340796B"]
+			id: "732647CC1B50296B"
+			size: 1.15d
+			tasks: [{
+				id: "03DE33CDBDB37D8D"
+				title: "Steam Production"
+				type: "checkmark"
+			}]
+			title: "Steam Machines"
+			x: -6.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["732647CC1B50296B"]
+			id: "78168F5F8B9919E9"
+			size: 1.15d
+			tasks: [{
+				id: "174AB373E547F9C0"
+				title: "Steam Multiblocks"
+				type: "checkmark"
+			}]
+			x: -6.5d
+			y: -14.5d
+		}
+		{
+			dependencies: ["78168F5F8B9919E9"]
+			id: "76228C45C02067AC"
+			size: 1.15d
+			tasks: [{
+				id: "6C01A2D58536C8CB"
+				title: "Parallels?"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: -14.5d
+		}
+		{
+			dependencies: ["714B4447A3F8608B"]
+			id: "08313993E5C2AF64"
+			shape: "circle"
+			size: 1.15d
+			tasks: [{
+				id: "479FA5CDE6F413A7"
+				title: "Powered Tools?"
+				type: "checkmark"
+			}]
+			x: -19.0d
+			y: -14.5d
+		}
+		{
+			dependencies: [
+				"15E62DAF56F509B8"
+				"1E0C6FF15F6CE004"
+				"3443BBC5B14518F9"
+				"3FC9DC26B87EB5A8"
+				"33EA960FFCB1A663"
+			]
+			id: "4B555792C60485E7"
+			shape: "gear"
+			size: 2.5d
+			tasks: [{
+				id: "47657BFD0DC88A5A"
+				item: "gtceu:basic_electronic_circuit"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["200D8C498A7163F8"]
+			hide_dependency_lines: true
+			id: "3443BBC5B14518F9"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "50928EDDDEA2A0EF"
+				item: "gtceu:resistor"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["76228C45C02067AC"]
+			id: "53E835C7B56F2F89"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "2F85704EACE0B60C"
+				item: "gtceu:wrought_iron_ingot"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["53E835C7B56F2F89"]
+			id: "69DF5D6495D75D23"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "161EB12F793C7AC5"
+				item: "gtceu:primitive_blast_furnace"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["732647CC1B50296B"]
+			id: "0C74B3EF4B1428CB"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "65C3820A1FA71D90"
+				item: "gtceu:lp_steam_extractor"
+				type: "item"
+			}]
+			title: "Rubber?"
+			x: -6.5d
+			y: -9.5d
+		}
+		{
+			id: "1E0C6FF15F6CE004"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "25D24DFC726EDFFE"
+				item: "gtceu:vacuum_tube"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["47D37073220AE941"]
+			hide_dependency_lines: true
+			id: "15E62DAF56F509B8"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "7CF1AC6A6001FEC3"
+				item: "gtceu:resin_printed_circuit_board"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0C74B3EF4B1428CB"]
+			id: "3FC9DC26B87EB5A8"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "7D25AA3B0E9B0E67"
+				item: "gtceu:copper_single_cable"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["69DF5D6495D75D23"]
+			id: "33EA960FFCB1A663"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "492D7BDF6D622F29"
+				item: "gtceu:steel_plate"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -7.0d
+		}
+		{
+			id: "657EB5123F793136"
+			shape: "gear"
+			size: 2.5d
+			tasks: [{
+				id: "153DCA8366F66782"
+				type: "checkmark"
+			}]
+			title: "Beginning of Gregtech Progression!"
+			x: -16.5d
+			y: -7.0d
+		}
+		{
+			id: "6562ABA8455E8E65"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "07E80C2C16DAC4CD"
+				item: "gtceu:bronze_ingot"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["6562ABA8455E8E65"]
+			id: "1AFC299E2CB32E60"
+			shape: "gear"
+			size: 2.5d
+			tasks: [{
+				id: "3FBF78D24B15127A"
+				title: "Welcome to the Steam Age!"
+				type: "checkmark"
+			}]
+			x: -9.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["08313993E5C2AF64"]
+			id: "687D58DD85499ACC"
+			size: 1.15d
+			tasks: [{
+				id: "68E204B08AC9BAFA"
+				title: "A Swiss Knife?"
+				type: "checkmark"
+			}]
+			x: -16.5d
+			y: -14.5d
+		}
+		{
+			dependencies: ["2CDF4F73A340796B"]
+			id: "223141EAD89BB12A"
+			size: 1.15d
+			tasks: [{
+				id: "1248248B87467610"
+				title: "Steam Power?"
+				type: "checkmark"
+			}]
+			x: -9.0d
+			y: -14.5d
+		}
+		{
+			dependencies: ["54EB5F903E0D0674"]
+			id: "3E952B6628C40910"
+			size: 1.15d
+			tasks: [{
+				id: "498A5763C2390334"
+				title: "Create: Vintage"
+				type: "checkmark"
+			}]
+			x: -19.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4B555792C60485E7"]
+			id: "02B1ED6C553035C0"
+			tasks: [{
+				id: "273F3050671AA601"
+				title: "End of Steam Age!"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: -2.0d
+		}
+	]
+	title: "Stone and Steam (Release 1)"
 }

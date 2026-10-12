@@ -6,6 +6,37 @@
 	id: "69E322132050E66A"
 	order_index: 0
 	quest_links: [ ]
-	quests: [ ]
-	title: "Processing Lines - Chapter 1"
+	quests: [
+		{
+			id: "02174C7CE8868ED2"
+			tasks: [{
+				id: "4232D45EEE530F96"
+				title: "lv circuits line"
+				type: "checkmark"
+			}]
+			x: -18.0d
+			y: -8.5d
+		}
+		{
+			id: "409039D61669B7EC"
+			tasks: [{
+				id: "74F3DC71EBD7146E"
+				title: "mv circuits line"
+				type: "checkmark"
+			}]
+			x: -18.0d
+			y: -6.0d
+		}
+		{
+			id: "44880FDDBCAA9C5D"
+			tasks: [{
+				id: "45A3BD24AF7582AB"
+				title: "hv circuits line"
+				type: "checkmark"
+			}]
+			x: -18.0d
+			y: -3.5d
+		}
+	]
+	title: " GT Processing Lines - LV to EV"
 }

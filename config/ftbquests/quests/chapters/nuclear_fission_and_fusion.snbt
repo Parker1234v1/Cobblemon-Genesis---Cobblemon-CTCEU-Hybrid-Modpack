@@ -1,0 +1,11 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nuclear_fission_and_fusion"
+	group: "2FAA7F1636C58549"
+	id: "075635656D31E2B0"
+	order_index: 5
+	quest_links: [ ]
+	quests: [ ]
+	title: "Nuclear Fission and Fusion"
+}

@@ -20,16 +20,6 @@
 			y: -3.0d
 		}
 		{
-			id: "75790C624457F126"
-			tasks: [{
-				id: "5D1F21A27C6DDB11"
-				title: "Ore Generation?"
-				type: "checkmark"
-			}]
-			x: 5.0d
-			y: -3.0d
-		}
-		{
 			id: "0C643F91E33E351C"
 			tasks: [{
 				id: "1349572583754E2B"
@@ -37,17 +27,7 @@
 				type: "checkmark"
 			}]
 			x: 1.0d
-			y: -7.0d
-		}
-		{
-			id: "738898F90259ABE9"
-			tasks: [{
-				id: "54D8502C49537894"
-				title: "Choosing your first Starter"
-				type: "checkmark"
-			}]
-			x: -3.0d
-			y: -3.0d
+			y: 0.0d
 		}
 		{
 			id: "71E0E2D968A54902"
@@ -56,8 +36,18 @@
 				title: "Cobblemon Progression"
 				type: "checkmark"
 			}]
-			x: 1.0d
-			y: 1.0d
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			id: "0B6365B03BE9C97F"
+			tasks: [{
+				id: "08B99680D9AA1B34"
+				title: "Gregtech Progression"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: 0.0d
 		}
 	]
 	title: "Welcome to Cobblemon Genesis!"

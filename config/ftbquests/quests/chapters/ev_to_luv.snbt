@@ -34,15 +34,15 @@
 			y: -1.0d
 		}
 		{
-			id: "71ED7CE2C4C38096"
+			id: "55FB9452F3965F97"
 			tasks: [{
-				id: "1A0B517E768F02C0"
-				item: "gtceu:nano_processor_mainframe"
+				id: "643F7DAB038EA7FA"
+				item: "gtceu:advanced_integrated_circuit"
 				type: "item"
 			}]
-			x: 6.0d
-			y: -1.0d
+			x: -18.0d
+			y: -14.5d
 		}
 	]
-	title: "EV to LuV (Release 3)"
+	title: "The Factory Must Grow (Release 3)"
 }

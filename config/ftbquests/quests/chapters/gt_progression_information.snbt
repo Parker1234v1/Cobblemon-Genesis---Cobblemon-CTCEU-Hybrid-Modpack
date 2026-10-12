@@ -6,6 +6,597 @@
 	id: "454BC70F6A43F373"
 	order_index: 5
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "158A06C337312876"
+			shape: "square"
+			tasks: [{
+				id: "35ADE40D510C10A2"
+				item: "gtceu:ulv_machine_casing"
+				type: "item"
+			}]
+			title: "ULV Circuits"
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			id: "2B2FCD3265A58383"
+			shape: "square"
+			tasks: [{
+				id: "7FF64BBE25F62CB2"
+				item: "gtceu:lv_machine_casing"
+				type: "item"
+			}]
+			title: "LV Circuits"
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			id: "2E1A13E1E616739D"
+			shape: "square"
+			tasks: [{
+				id: "64ABF06E5C055622"
+				item: "gtceu:mv_machine_casing"
+				type: "item"
+			}]
+			title: "MV Circuits"
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			id: "614301F56BCBE2CA"
+			shape: "square"
+			tasks: [{
+				id: "1D79477781480117"
+				item: "gtceu:hv_machine_casing"
+				type: "item"
+			}]
+			title: "HV Circuits"
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			id: "2B1F86B4113A2982"
+			shape: "square"
+			tasks: [{
+				id: "3722B380682F1FC9"
+				item: "gtceu:ev_machine_casing"
+				type: "item"
+			}]
+			title: "EV Circuits"
+			x: 0.5d
+			y: 5.0d
+		}
+		{
+			id: "2814FF45579AB48F"
+			shape: "square"
+			tasks: [{
+				id: "0B4B34473626AFE8"
+				item: "gtceu:iv_machine_casing"
+				type: "item"
+			}]
+			title: "IV Circuits"
+			x: 0.5d
+			y: 6.0d
+		}
+		{
+			id: "4297E2FAC797B4EE"
+			shape: "square"
+			tasks: [{
+				id: "584C6DC015F6E24D"
+				item: "gtceu:luv_machine_casing"
+				type: "item"
+			}]
+			title: "LuV Circuits"
+			x: 0.5d
+			y: 7.0d
+		}
+		{
+			id: "57BFC6843C102921"
+			shape: "square"
+			tasks: [{
+				id: "038EE74C0407BD4E"
+				item: "gtceu:zpm_machine_casing"
+				type: "item"
+			}]
+			title: "ZPM Circuits"
+			x: 0.5d
+			y: 8.0d
+		}
+		{
+			id: "3D2EDAA36D74D03E"
+			shape: "square"
+			tasks: [{
+				id: "51B839F5CCC9FE77"
+				item: "gtceu:uv_machine_casing"
+				type: "item"
+			}]
+			title: "UV Circuits"
+			x: 0.5d
+			y: 9.0d
+		}
+		{
+			id: "794F28EC6D7CF673"
+			shape: "square"
+			tasks: [{
+				id: "18D32247EDAACF96"
+				item: "gtceu:uhv_machine_casing"
+				type: "item"
+			}]
+			title: "UHV Circuits"
+			x: 0.5d
+			y: 10.0d
+		}
+		{
+			id: "4222BAA38BEBD477"
+			shape: "square"
+			tasks: [{
+				id: "62A3AF26A24EA299"
+				title: "uev machine casing"
+				type: "checkmark"
+			}]
+			title: "UEV Circuits"
+			x: 0.5d
+			y: 11.0d
+		}
+		{
+			id: "0BBFB7C3B662A189"
+			shape: "square"
+			tasks: [{
+				id: "7958FA90180FD26C"
+				title: "uiv machine casing"
+				type: "checkmark"
+			}]
+			title: "UIV Circuits"
+			x: 0.5d
+			y: 12.0d
+		}
+		{
+			id: "20AC34D5A2747AFC"
+			shape: "square"
+			tasks: [{
+				id: "326053EBED9C8FED"
+				title: "uxv machine casing"
+				type: "checkmark"
+			}]
+			title: "UXV Circuits"
+			x: 0.5d
+			y: 13.0d
+		}
+		{
+			id: "1B79F5AF1BACB4F4"
+			shape: "rsquare"
+			tasks: [{
+				id: "5E73C39D7177AF3D"
+				item: "gtceu:basic_electronic_circuit"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "40964F84F64EAB7F"
+			shape: "rsquare"
+			tasks: [{
+				id: "1EB312B8EA5E50D0"
+				item: "gtceu:good_electronic_circuit"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			id: "75E4FF5DF73D2084"
+			shape: "rsquare"
+			tasks: [{
+				id: "15C4DB7B48B4FB37"
+				item: "gtceu:advanced_integrated_circuit"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			id: "3F18BFC2A3DFB9FD"
+			shape: "rsquare"
+			tasks: [{
+				id: "776F65DFA58BCF02"
+				item: "gtceu:micro_processor_computer"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			id: "27D6CC4A37FCCC5C"
+			shape: "rsquare"
+			tasks: [{
+				id: "2CFBAA4E1F55AF7F"
+				item: "gtceu:micro_processor_mainframe"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "0C003022F7F6343D"
+			shape: "rsquare"
+			tasks: [{
+				id: "6AD365637BE3A53A"
+				item: "gtceu:vacuum_tube"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			id: "4EA3C93C90C4E415"
+			shape: "rsquare"
+			tasks: [{
+				id: "5E1880CC74EE1F34"
+				item: "gtceu:basic_integrated_circuit"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			id: "741B932FD3CB4046"
+			shape: "rsquare"
+			tasks: [{
+				id: "044587E7B1D54D88"
+				item: "gtceu:good_integrated_circuit"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			id: "364E2064F82D2BD5"
+			shape: "rsquare"
+			tasks: [{
+				id: "28CA5A7BC6D3F480"
+				item: "gtceu:nano_processor_mainframe"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 7.0d
+		}
+		{
+			id: "23A11171D38A21A8"
+			shape: "rsquare"
+			tasks: [{
+				id: "629C2C8E6BA0A7E8"
+				item: "gtceu:quantum_processor_mainframe"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			id: "5A2FE0A5D01D626F"
+			shape: "rsquare"
+			tasks: [{
+				id: "78A6023FA6993180"
+				item: "gtceu:crystal_processor_mainframe"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 9.0d
+		}
+		{
+			id: "448DA5F0BA1D7137"
+			shape: "rsquare"
+			tasks: [{
+				id: "4F246127F20662AC"
+				item: "gtceu:wetware_processor_mainframe"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 10.0d
+		}
+		{
+			id: "797BEC3F13448500"
+			shape: "rsquare"
+			tasks: [{
+				id: "1913990FEAA06E22"
+				item: "gtceu:nand_chip"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			id: "4E2F3B82A7C63CC6"
+			shape: "rsquare"
+			tasks: [{
+				id: "64CDFC5409EE993D"
+				item: "gtceu:microchip_processor"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "718BE27B3A1BF3C9"
+			shape: "rsquare"
+			tasks: [{
+				id: "5ED4117DAED96A30"
+				item: "gtceu:micro_processor"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			id: "4E15571E66383C1A"
+			shape: "rsquare"
+			tasks: [{
+				id: "2419C6EB0734E6CB"
+				item: "gtceu:micro_processor_assembly"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "28ED88C59FF4F3F7"
+			shape: "rsquare"
+			tasks: [{
+				id: "04C0C084103CC487"
+				item: "gtceu:nano_processor"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			id: "4D41C934C4259621"
+			shape: "rsquare"
+			tasks: [{
+				id: "3F4C72139FF3688B"
+				item: "gtceu:nano_processor_assembly"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			id: "44522DEA1DAB1AD0"
+			shape: "rsquare"
+			tasks: [{
+				id: "7197B113AD7DC3A7"
+				item: "gtceu:nano_processor_computer"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			id: "232BA38192FF07D4"
+			shape: "rsquare"
+			tasks: [{
+				id: "43CA903065CD7E78"
+				item: "gtceu:quantum_processor"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			id: "10906340339C7D5D"
+			shape: "rsquare"
+			tasks: [{
+				id: "26AE33EFFF7393EB"
+				item: "gtceu:quantum_processor_assembly"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			id: "51018C40EFD3B0FA"
+			shape: "rsquare"
+			tasks: [{
+				id: "0671705A0441CECE"
+				item: "gtceu:quantum_processor_computer"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			id: "02AF8130C54375FC"
+			shape: "rsquare"
+			tasks: [{
+				id: "5DA933520BFECB09"
+				item: "gtceu:crystal_processor"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 6.0d
+		}
+		{
+			id: "4F80F0230ED4CE53"
+			shape: "rsquare"
+			tasks: [{
+				id: "12B4AE48D6B4E6FA"
+				item: "gtceu:crystal_processor_assembly"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 7.0d
+		}
+		{
+			id: "01B2E4792A6881C5"
+			shape: "rsquare"
+			tasks: [{
+				id: "517731A58F072ACB"
+				item: "gtceu:crystal_processor_computer"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 8.0d
+		}
+		{
+			id: "128B0AE13CAADAA4"
+			shape: "rsquare"
+			tasks: [{
+				id: "2B62D5FFED11D895"
+				item: "gtceu:wetware_processor"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 7.0d
+		}
+		{
+			id: "089CAFE8EE44181F"
+			shape: "rsquare"
+			tasks: [{
+				id: "409C40C6717FBF37"
+				item: "gtceu:wetware_processor_assembly"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			id: "7ADAF5A7F8C338B0"
+			shape: "rsquare"
+			tasks: [{
+				id: "548B4DFCD35F2088"
+				item: "gtceu:wetware_processor_computer"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 9.0d
+		}
+		{
+			id: "2C81124F3710C9A4"
+			subtitle: "prismatic"
+			tasks: [{
+				id: "2E48D1CAC4718F1B"
+				title: "UEV Circuit"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: 11.0d
+		}
+		{
+			id: "4F3715227FCECA77"
+			subtitle: "chaotic"
+			tasks: [{
+				id: "66084B7E0FFD3B56"
+				title: "UIV Circuit"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 12.0d
+		}
+		{
+			id: "730592A752ED2255"
+			subtitle: "transcendent"
+			tasks: [{
+				id: "3AF43C40CCB2A22A"
+				title: "UX#V"
+				type: "checkmark"
+			}]
+			title: "UXV Circuit"
+			x: 11.0d
+			y: 13.0d
+		}
+		{
+			id: "158AE47705CC6CC7"
+			tasks: [{
+				id: "495B6541E585A9D0"
+				title: "runic zpm"
+				type: "checkmark"
+			}]
+			title: "prismatic zpm"
+			x: 9.0d
+			y: 8.0d
+		}
+		{
+			id: "593449962D786E4D"
+			tasks: [{
+				id: "7C7C1B91493248CB"
+				title: "runic uv"
+				type: "checkmark"
+			}]
+			title: "prismatic uv"
+			x: 9.0d
+			y: 9.0d
+		}
+		{
+			id: "151FE90E693763E3"
+			tasks: [{
+				id: "63D4CDBA359FDA52"
+				title: "prismatic uhv"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: 10.0d
+		}
+		{
+			id: "21709C1441285E3B"
+			tasks: [{
+				id: "0AE49984BEE5A68C"
+				title: "chaotic uv"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			id: "72D66A7E1D9E293F"
+			tasks: [{
+				id: "01DC4EE3DF7BF5E7"
+				title: "chaotic uhv"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 10.0d
+		}
+		{
+			id: "71A6FA313ADDE8FB"
+			tasks: [{
+				id: "36DC4C23B5380491"
+				title: "chaotic uev"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 11.0d
+		}
+		{
+			id: "02E999159CE96296"
+			tasks: [{
+				id: "7C2E58BB3BF3A94B"
+				title: "transcendent uiv"
+				type: "checkmark"
+			}]
+			x: 11.0d
+			y: 12.0d
+		}
+		{
+			id: "58F34985831FD36C"
+			tasks: [{
+				id: "4E80A6533FBAE3C3"
+				title: "transcendent uhv"
+				type: "checkmark"
+			}]
+			x: 11.0d
+			y: 10.0d
+		}
+		{
+			id: "1A13481FD3538D61"
+			tasks: [{
+				id: "4AC5F4AE65B2540C"
+				title: "transcendent UEV"
+				type: "checkmark"
+			}]
+			x: 11.0d
+			y: 11.0d
+		}
+	]
 	title: "GT Progression Information"
 }

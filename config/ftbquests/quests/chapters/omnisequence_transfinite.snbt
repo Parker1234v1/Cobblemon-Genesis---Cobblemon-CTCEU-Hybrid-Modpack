@@ -1,11 +1,11 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "ae2_addons"
+	filename: "omnisequence_transfinite"
 	group: "12976D58F8393CDC"
-	id: "725AD5166A308FC3"
+	id: "5E63C59719C92A88"
 	order_index: 2
 	quest_links: [ ]
 	quests: [ ]
-	title: "AE2 Addons (NEO ECO AE2)"
+	title: "OmniSequence Transfinite"
 }
