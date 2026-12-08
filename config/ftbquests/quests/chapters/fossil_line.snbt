@@ -1,0 +1,11 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fossil_line"
+	group: "2C635A8279381557"
+	id: "7B8AB63E1623D945"
+	order_index: 2
+	quest_links: [ ]
+	quests: [ ]
+	title: "Fossil Line (LV)"
+}

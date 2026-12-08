@@ -1,6 +1,6 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "rsquare"
 	filename: "gt_progression_information"
 	group: "7156C6E5515A225A"
 	id: "454BC70F6A43F373"
@@ -171,7 +171,7 @@
 				item: "gtceu:basic_electronic_circuit"
 				type: "item"
 			}]
-			x: 2.0d
+			x: 2.5d
 			y: 2.0d
 		}
 		{
@@ -182,7 +182,7 @@
 				item: "gtceu:good_electronic_circuit"
 				type: "item"
 			}]
-			x: 2.0d
+			x: 2.5d
 			y: 3.0d
 		}
 		{
@@ -193,7 +193,7 @@
 				item: "gtceu:advanced_integrated_circuit"
 				type: "item"
 			}]
-			x: 3.0d
+			x: 3.5d
 			y: 4.0d
 		}
 		{
@@ -204,7 +204,7 @@
 				item: "gtceu:micro_processor_computer"
 				type: "item"
 			}]
-			x: 4.0d
+			x: 4.5d
 			y: 5.0d
 		}
 		{
@@ -215,7 +215,7 @@
 				item: "gtceu:micro_processor_mainframe"
 				type: "item"
 			}]
-			x: 4.0d
+			x: 4.5d
 			y: 6.0d
 		}
 		{
@@ -226,7 +226,7 @@
 				item: "gtceu:vacuum_tube"
 				type: "item"
 			}]
-			x: 2.0d
+			x: 2.5d
 			y: 1.0d
 		}
 		{
@@ -237,7 +237,7 @@
 				item: "gtceu:basic_integrated_circuit"
 				type: "item"
 			}]
-			x: 3.0d
+			x: 3.5d
 			y: 2.0d
 		}
 		{
@@ -248,7 +248,7 @@
 				item: "gtceu:good_integrated_circuit"
 				type: "item"
 			}]
-			x: 3.0d
+			x: 3.5d
 			y: 3.0d
 		}
 		{
@@ -259,7 +259,7 @@
 				item: "gtceu:nano_processor_mainframe"
 				type: "item"
 			}]
-			x: 5.0d
+			x: 5.5d
 			y: 7.0d
 		}
 		{
@@ -270,7 +270,7 @@
 				item: "gtceu:quantum_processor_mainframe"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 6.5d
 			y: 8.0d
 		}
 		{
@@ -281,7 +281,7 @@
 				item: "gtceu:crystal_processor_mainframe"
 				type: "item"
 			}]
-			x: 7.0d
+			x: 7.5d
 			y: 9.0d
 		}
 		{
@@ -292,7 +292,7 @@
 				item: "gtceu:wetware_processor_mainframe"
 				type: "item"
 			}]
-			x: 8.0d
+			x: 8.5d
 			y: 10.0d
 		}
 		{
@@ -303,7 +303,7 @@
 				item: "gtceu:nand_chip"
 				type: "item"
 			}]
-			x: 4.0d
+			x: 4.5d
 			y: 1.0d
 		}
 		{
@@ -314,7 +314,7 @@
 				item: "gtceu:microchip_processor"
 				type: "item"
 			}]
-			x: 4.0d
+			x: 4.5d
 			y: 2.0d
 		}
 		{
@@ -325,7 +325,7 @@
 				item: "gtceu:micro_processor"
 				type: "item"
 			}]
-			x: 4.0d
+			x: 4.5d
 			y: 3.0d
 		}
 		{
@@ -336,7 +336,7 @@
 				item: "gtceu:micro_processor_assembly"
 				type: "item"
 			}]
-			x: 4.0d
+			x: 4.5d
 			y: 4.0d
 		}
 		{
@@ -347,7 +347,7 @@
 				item: "gtceu:nano_processor"
 				type: "item"
 			}]
-			x: 5.0d
+			x: 5.5d
 			y: 4.0d
 		}
 		{
@@ -358,7 +358,7 @@
 				item: "gtceu:nano_processor_assembly"
 				type: "item"
 			}]
-			x: 5.0d
+			x: 5.5d
 			y: 5.0d
 		}
 		{
@@ -369,7 +369,7 @@
 				item: "gtceu:nano_processor_computer"
 				type: "item"
 			}]
-			x: 5.0d
+			x: 5.5d
 			y: 6.0d
 		}
 		{
@@ -380,7 +380,7 @@
 				item: "gtceu:quantum_processor"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 6.5d
 			y: 5.0d
 		}
 		{
@@ -391,7 +391,7 @@
 				item: "gtceu:quantum_processor_assembly"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 6.5d
 			y: 6.0d
 		}
 		{
@@ -402,7 +402,7 @@
 				item: "gtceu:quantum_processor_computer"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 6.5d
 			y: 7.0d
 		}
 		{
@@ -413,7 +413,7 @@
 				item: "gtceu:crystal_processor"
 				type: "item"
 			}]
-			x: 7.0d
+			x: 7.5d
 			y: 6.0d
 		}
 		{
@@ -424,7 +424,7 @@
 				item: "gtceu:crystal_processor_assembly"
 				type: "item"
 			}]
-			x: 7.0d
+			x: 7.5d
 			y: 7.0d
 		}
 		{
@@ -435,7 +435,7 @@
 				item: "gtceu:crystal_processor_computer"
 				type: "item"
 			}]
-			x: 7.0d
+			x: 7.5d
 			y: 8.0d
 		}
 		{
@@ -446,7 +446,7 @@
 				item: "gtceu:wetware_processor"
 				type: "item"
 			}]
-			x: 8.0d
+			x: 8.5d
 			y: 7.0d
 		}
 		{
@@ -457,7 +457,7 @@
 				item: "gtceu:wetware_processor_assembly"
 				type: "item"
 			}]
-			x: 8.0d
+			x: 8.5d
 			y: 8.0d
 		}
 		{
@@ -468,7 +468,7 @@
 				item: "gtceu:wetware_processor_computer"
 				type: "item"
 			}]
-			x: 8.0d
+			x: 8.5d
 			y: 9.0d
 		}
 		{
@@ -479,7 +479,7 @@
 				title: "UEV Circuit"
 				type: "checkmark"
 			}]
-			x: 9.0d
+			x: 9.5d
 			y: 11.0d
 		}
 		{
@@ -490,7 +490,7 @@
 				title: "UIV Circuit"
 				type: "checkmark"
 			}]
-			x: 10.0d
+			x: 10.5d
 			y: 12.0d
 		}
 		{
@@ -502,7 +502,7 @@
 				type: "checkmark"
 			}]
 			title: "UXV Circuit"
-			x: 11.0d
+			x: 11.5d
 			y: 13.0d
 		}
 		{
@@ -513,7 +513,7 @@
 				type: "checkmark"
 			}]
 			title: "prismatic zpm"
-			x: 9.0d
+			x: 9.5d
 			y: 8.0d
 		}
 		{
@@ -524,7 +524,7 @@
 				type: "checkmark"
 			}]
 			title: "prismatic uv"
-			x: 9.0d
+			x: 9.5d
 			y: 9.0d
 		}
 		{
@@ -534,7 +534,7 @@
 				title: "prismatic uhv"
 				type: "checkmark"
 			}]
-			x: 9.0d
+			x: 9.5d
 			y: 10.0d
 		}
 		{
@@ -544,7 +544,7 @@
 				title: "chaotic uv"
 				type: "checkmark"
 			}]
-			x: 10.0d
+			x: 10.5d
 			y: 9.0d
 		}
 		{
@@ -554,7 +554,7 @@
 				title: "chaotic uhv"
 				type: "checkmark"
 			}]
-			x: 10.0d
+			x: 10.5d
 			y: 10.0d
 		}
 		{
@@ -564,7 +564,7 @@
 				title: "chaotic uev"
 				type: "checkmark"
 			}]
-			x: 10.0d
+			x: 10.5d
 			y: 11.0d
 		}
 		{
@@ -574,7 +574,7 @@
 				title: "transcendent uiv"
 				type: "checkmark"
 			}]
-			x: 11.0d
+			x: 11.5d
 			y: 12.0d
 		}
 		{
@@ -584,7 +584,7 @@
 				title: "transcendent uhv"
 				type: "checkmark"
 			}]
-			x: 11.0d
+			x: 11.5d
 			y: 10.0d
 		}
 		{
@@ -594,7 +594,7 @@
 				title: "transcendent UEV"
 				type: "checkmark"
 			}]
-			x: 11.0d
+			x: 11.5d
 			y: 11.0d
 		}
 	]

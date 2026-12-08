@@ -1,6 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
+	default_quest_size: 1.15d
 	filename: "lv_to_hv"
 	group: "7156C6E5515A225A"
 	id: "0B2C1145A1CBA36F"
@@ -171,8 +172,8 @@
 				item: "gtceu:lv_conveyor_module"
 				type: "item"
 			}]
-			x: -7.5d
-			y: -15.5d
+			x: -7.475d
+			y: -15.524999999999999d
 		}
 		{
 			dependencies: [
@@ -187,8 +188,9 @@
 				item: "gtceu:lv_assembler"
 				type: "item"
 			}]
-			x: -7.5d
-			y: -13.0d
+			title: "Electrical Assemblies"
+			x: -7.475d
+			y: -13.024999999999999d
 		}
 		{
 			dependencies: ["645FF5AC2E7600AE"]
@@ -278,14 +280,11 @@
 				type: "checkmark"
 			}]
 			title: "Ore Processing"
-			x: -12.5d
-			y: -8.0d
+			x: -14.95d
+			y: -8.049999999999999d
 		}
 		{
-			dependencies: [
-				"0C16FC7BDBFA6009"
-				"4DBC34E1AC227780"
-			]
+			dependencies: ["0C16FC7BDBFA6009"]
 			id: "737AEF3EE3609734"
 			size: 1.15d
 			tasks: [{
@@ -305,19 +304,7 @@
 				title: "Basic Mining Rig"
 				type: "checkmark"
 			}]
-			x: -15.0d
-			y: -5.5d
-		}
-		{
-			dependencies: ["36A8BB26109C886B"]
-			id: "4DBC34E1AC227780"
-			size: 1.15d
-			tasks: [{
-				id: "622D33B83D38F642"
-				title: "Geode Sifter"
-				type: "checkmark"
-			}]
-			x: -17.5d
+			x: -14.95d
 			y: -5.5d
 		}
 		{
@@ -330,7 +317,7 @@
 				item: "gtceu:lv_cutter"
 				type: "item"
 			}]
-			x: -15.0d
+			x: -12.5d
 			y: -8.0d
 		}
 		{
@@ -409,8 +396,8 @@
 				item: "gtceu:ulpic_chip"
 				type: "item"
 			}]
-			x: -2.5d
-			y: -8.0d
+			x: 0.0d
+			y: -2.8749999999999996d
 		}
 		{
 			dependencies: ["76D78534B151C09C"]
@@ -422,8 +409,8 @@
 				item: "gtceu:ram_chip"
 				type: "item"
 			}]
-			x: -7.5d
-			y: 0.5d
+			x: -7.475d
+			y: -0.575d
 		}
 		{
 			dependencies: ["76D78534B151C09C"]
@@ -436,7 +423,7 @@
 				type: "item"
 			}]
 			x: -7.5d
-			y: -1.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["58D4163BACEDCA35"]
@@ -538,7 +525,7 @@
 				title: "Complete either Iron III Chloride or Sodium Persulfate"
 				type: "checkmark"
 			}]
-			x: -12.5d
+			x: -14.95d
 			y: -0.575d
 		}
 		{
@@ -576,13 +563,13 @@
 				title: "Improved Processing Lines"
 				type: "checkmark"
 			}]
-			x: -6.5d
-			y: -9.5d
+			x: -6.324999999999999d
+			y: -9.2d
 		}
 		{
 			dependencies: [
-				"42B8B459282CF872"
 				"505FFBD9FFE27053"
+				"62902E35A507A45C"
 			]
 			id: "0BB15296926DE883"
 			shape: "square"
@@ -671,8 +658,8 @@
 				item: "gtceu:basic_integrated_circuit"
 				type: "item"
 			}]
-			x: -7.5d
-			y: -3.0d
+			x: -9.774999999999999d
+			y: -0.575d
 		}
 		{
 			dependencies: [
@@ -680,13 +667,15 @@
 				"3DE5FBA1261C9A10"
 			]
 			id: "469482F5F4B2A43D"
+			shape: "square"
 			size: 1.15d
 			tasks: [{
-				id: "393EF16EFF2FEE59"
-				title: "Cheaper Circuits?"
-				type: "checkmark"
+				id: "45422F6D9D9EA596"
+				item: "gtceu:mv_circuit_assembler"
+				type: "item"
 			}]
-			x: -10.0d
+			title: "Cheaper Circuits"
+			x: -12.5d
 			y: -0.5d
 		}
 		{
@@ -737,8 +726,8 @@
 				item: "gtceu:annealed_copper_ingot"
 				type: "item"
 			}]
-			x: -12.649999999999999d
-			y: 2.3d
+			x: -12.5d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -757,6 +746,141 @@
 			}]
 			x: -10.0d
 			y: 2.5d
+		}
+		{
+			dependencies: ["52BBE1E099111DB6"]
+			id: "0F3905B2080B51CF"
+			tasks: [{
+				id: "327A2C314DFFC005"
+				title: "Underwater Exploration?"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -13.0d
+		}
+		{
+			id: "4A688B06ADA881A3"
+			tasks: [{
+				id: "050126768A967D99"
+				title: "Oceanic Sifter Platform"
+				type: "checkmark"
+			}]
+			title: "Oceanic Sifter"
+			x: -17.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["641A870BE47C51A6"]
+			id: "61BBB0900AE80A99"
+			tasks: [{
+				id: "325284A9157FFEB5"
+				title: "Pressure Suit"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["641A870BE47C51A6"]
+			id: "01A6E0CA37A71446"
+			tasks: [{
+				id: "56D12272C668185B"
+				title: "Harpoon"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["0F3905B2080B51CF"]
+			id: "641A870BE47C51A6"
+			tasks: [{
+				id: "042621DEB8315D69"
+				title: "Fishing Equipment"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["641A870BE47C51A6"]
+			id: "6E7EF96B6AB1C70F"
+			tasks: [{
+				id: "4C238DEADC57AD67"
+				title: "Sonar Miner"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["0F3905B2080B51CF"]
+			id: "0956CF0945123B7C"
+			tasks: [{
+				id: "5C3BDC4747EED3DE"
+				title: "Oceanic Ores?"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["645FF5AC2E7600AE"]
+			id: "02783BC3B316161C"
+			shape: "square"
+			tasks: [{
+				id: "7EBA8D17A04116A4"
+				item: "cobblemon:poke_ball"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -14.5d
+		}
+		{
+			dependencies: ["42B8B459282CF872"]
+			id: "62902E35A507A45C"
+			shape: "square"
+			size: 1.15d
+			tasks: [{
+				id: "199958D67814BC5B"
+				item: "gtceu:mv_assembler"
+				type: "item"
+			}]
+			title: "Upgraded Electrical Assembly"
+			x: -2.5d
+			y: -8.0d
+		}
+		{
+			id: "74ED59586A3F1F58"
+			tasks: [{
+				id: "05C9134EF35C888E"
+				title: "Chemical Treating of Materials"
+				type: "checkmark"
+			}]
+			x: -15.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["62902E35A507A45C"]
+			id: "0AB050F4DA52183A"
+			tasks: [{
+				id: "76F7466EC875D72D"
+				item: "cobblemon:great_ball"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			id: "08A6EE9875F5CCDB"
+			tasks: [{
+				id: "391A461E22940FAF"
+				title: "Tier 1 PokeBall"
+				type: "checkmark"
+			}]
+			title: "Tier 1 Enhanced PokeBall"
+			x: -10.0d
+			y: 5.5d
 		}
 	]
 	title: "Industrial Revolution (Release 2)"

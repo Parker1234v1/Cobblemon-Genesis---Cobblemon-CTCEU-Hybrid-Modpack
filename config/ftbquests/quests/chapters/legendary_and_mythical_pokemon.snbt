@@ -4,7 +4,7 @@
 	filename: "legendary_and_mythical_pokemon"
 	group: "2C635A8279381557"
 	id: "608E60D4DD2ACA23"
-	order_index: 10
+	order_index: 12
 	quest_links: [ ]
 	quests: [
 		{
@@ -51,7 +51,7 @@
 				type: "checkmark"
 			}]
 			x: 11.0d
-			y: 23.0d
+			y: 22.5d
 		}
 		{
 			dependencies: [
@@ -161,7 +161,7 @@
 				type: "checkmark"
 			}]
 			x: 14.0d
-			y: 16.5d
+			y: 15.5d
 		}
 		{
 			dependencies: [
@@ -401,7 +401,7 @@
 			}]
 			title: "Uxie"
 			x: 12.5d
-			y: 14.0d
+			y: 13.0d
 		}
 		{
 			id: "303E3CDD9008682B"
@@ -411,7 +411,7 @@
 				type: "checkmark"
 			}]
 			x: 14.0d
-			y: 14.0d
+			y: 13.0d
 		}
 		{
 			id: "42C69D746118C521"
@@ -421,7 +421,7 @@
 				type: "checkmark"
 			}]
 			x: 15.5d
-			y: 14.0d
+			y: 13.0d
 		}
 		{
 			id: "39965C0792DEA833"
@@ -431,7 +431,7 @@
 				type: "checkmark"
 			}]
 			x: 12.5d
-			y: 19.5d
+			y: 18.0d
 		}
 		{
 			id: "62431AD2B6CDE147"
@@ -441,7 +441,7 @@
 				type: "checkmark"
 			}]
 			x: 14.0d
-			y: 19.5d
+			y: 18.0d
 		}
 		{
 			id: "3FFBFD15819D5D6E"
@@ -451,7 +451,7 @@
 				type: "checkmark"
 			}]
 			x: 15.5d
-			y: 19.5d
+			y: 18.0d
 		}
 		{
 			id: "1F197F5A7F4E7091"
@@ -461,7 +461,7 @@
 				type: "checkmark"
 			}]
 			x: 11.5d
-			y: 15.5d
+			y: 14.5d
 		}
 		{
 			id: "44A9B5A821AA7C20"
@@ -471,7 +471,7 @@
 				type: "checkmark"
 			}]
 			x: 11.5d
-			y: 18.5d
+			y: 17.0d
 		}
 		{
 			id: "4C1F43482AD0BC95"
@@ -481,7 +481,7 @@
 				type: "checkmark"
 			}]
 			x: 16.5d
-			y: 16.5d
+			y: 15.5d
 		}
 		{
 			id: "7E06FDF9B704B9E1"
@@ -491,7 +491,7 @@
 				type: "checkmark"
 			}]
 			x: 13.5d
-			y: 22.5d
+			y: 22.0d
 		}
 		{
 			id: "7B98B4B52EAFC599"
@@ -501,7 +501,7 @@
 				type: "checkmark"
 			}]
 			x: 12.0d
-			y: 25.0d
+			y: 24.5d
 		}
 		{
 			id: "54DA9E2E6FD01C63"
@@ -511,7 +511,7 @@
 				type: "checkmark"
 			}]
 			x: 13.0d
-			y: 24.0d
+			y: 23.5d
 		}
 		{
 			id: "50B35717B252EC0C"
@@ -521,7 +521,7 @@
 				type: "checkmark"
 			}]
 			x: 10.0d
-			y: 25.0d
+			y: 24.5d
 		}
 		{
 			id: "001D9129AB9163D7"
@@ -531,7 +531,7 @@
 				type: "checkmark"
 			}]
 			x: 9.0d
-			y: 24.0d
+			y: 23.5d
 		}
 		{
 			id: "4F1CB2C2BAD14A0B"
@@ -541,7 +541,7 @@
 				type: "checkmark"
 			}]
 			x: 8.5d
-			y: 22.5d
+			y: 22.0d
 		}
 		{
 			id: "4272EB6B458558F8"
@@ -551,7 +551,7 @@
 				type: "checkmark"
 			}]
 			x: 9.5d
-			y: 21.5d
+			y: 21.0d
 		}
 		{
 			id: "3A2C6B9D50E94321"
@@ -561,7 +561,7 @@
 				type: "checkmark"
 			}]
 			x: 11.0d
-			y: 21.0d
+			y: 20.5d
 		}
 		{
 			id: "5207F0BAEC2C11A8"
@@ -571,7 +571,7 @@
 				type: "checkmark"
 			}]
 			x: 12.5d
-			y: 21.5d
+			y: 21.0d
 		}
 		{
 			id: "47EE437CBEEF6184"
@@ -711,7 +711,7 @@
 				type: "checkmark"
 			}]
 			x: -3.0d
-			y: 33.0d
+			y: 32.5d
 		}
 		{
 			id: "44D943FB255649FB"

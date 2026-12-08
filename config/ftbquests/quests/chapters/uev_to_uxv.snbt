@@ -6,6 +6,37 @@
 	id: "7A19B7D84BCB2886"
 	order_index: 4
 	quest_links: [ ]
-	quests: [ ]
-	title: "UEV, UIV and UXV (Release 5)"
+	quests: [
+		{
+			id: "2C0E777219763116"
+			tasks: [{
+				id: "158FB1DBB9DFB6EA"
+				title: "uev circuit"
+				type: "checkmark"
+			}]
+			x: -7.0d
+			y: -1.0d
+		}
+		{
+			id: "2CA6C4C63D981D29"
+			tasks: [{
+				id: "492BA481E1556E9F"
+				title: "uiv circuit"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			id: "6B85496D9AF2329F"
+			tasks: [{
+				id: "499A39DAD31C591E"
+				title: "uxv circuit"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+	]
+	title: "Mastery over Existence (Release 5)"
 }

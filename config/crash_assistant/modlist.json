@@ -149,14 +149,6 @@
     "curseForgeHash": 2689350586,
     "modrinthHash": "21f7ceaae8a5bca268ef98063db69a46dde6fd5e"
   },
-  "crazyae2addons-3.2.5-all.jar": {
-    "jarName": "crazyae2addons-3.2.5-all.jar",
-    "modId": "crazyae2addons",
-    "name": "Crazy AE2 Addons",
-    "version": "3.2.5",
-    "curseForgeHash": 3302826349,
-    "modrinthHash": "30519bb121bb2b125143a221f85dd9c908f48ee7"
-  },
   "create-1.20.1-6.0.8.jar": {
     "jarName": "create-1.20.1-6.0.8.jar",
     "modId": "create",
@@ -433,14 +425,6 @@
     "version": "20.4.2",
     "curseForgeHash": 4198728186,
     "modrinthHash": "8a765a12a478281f7cab603983d318989c505289"
-  },
-  "omnisequence-transfinite-2.0.4-forge.jar": {
-    "jarName": "omnisequence-transfinite-2.0.4-forge.jar",
-    "modId": "molecularmanipulator",
-    "name": "OmniSequence: Transfinite",
-    "version": "2.0.4-forge",
-    "curseForgeHash": 1643872988,
-    "modrinthHash": "6fa93409a49d6e2f52608cdc17a40eb83581c9ab"
   },
   "resourcefulconfig-forge-1.20.1-2.1.3.jar": {
     "jarName": "resourcefulconfig-forge-1.20.1-2.1.3.jar",

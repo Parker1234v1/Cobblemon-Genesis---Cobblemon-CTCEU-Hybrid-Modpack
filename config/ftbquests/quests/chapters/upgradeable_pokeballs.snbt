@@ -9,34 +9,14 @@
 	quest_links: [ ]
 	quests: [
 		{
-			id: "603364374347C43B"
-			tasks: [{
-				id: "3663C3D35635EA69"
-				item: "gtceu:advanced_integrated_circuit"
-				type: "item"
-			}]
-			x: -5.0d
-			y: -5.5d
-		}
-		{
-			id: "38FF7C17A45F2E4E"
-			tasks: [{
-				id: "2C7C02B94649E8F4"
-				title: "Tier 1 Great Ball"
-				type: "checkmark"
-			}]
-			x: -6.0d
-			y: -6.5d
-		}
-		{
 			id: "582281D091EB3421"
 			tasks: [{
 				id: "5C5138E0DBDFF460"
 				title: "Tier 2 Great Ball"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: -10.0d
+			x: -9.5d
+			y: -4.5d
 		}
 		{
 			id: "2CF3A2EA6494CF7F"
@@ -45,8 +25,8 @@
 				title: "Tier 3 Great Ball"
 				type: "checkmark"
 			}]
-			x: 6.0d
-			y: -6.5d
+			x: -9.5d
+			y: -2.0d
 		}
 		{
 			id: "6B1BD3E2D58EFE7A"
@@ -56,8 +36,8 @@
 				type: "checkmark"
 			}]
 			title: "Tier 3 Quick/Ultra Balls"
-			x: -6.0d
-			y: 3.0d
+			x: -9.5d
+			y: 6.0d
 		}
 		{
 			id: "1C0DE7CEA639A8E1"
@@ -67,8 +47,8 @@
 				type: "checkmark"
 			}]
 			title: "Tier 1 Quick/Ultra Balls"
-			x: 6.0d
-			y: 3.0d
+			x: -9.5d
+			y: 1.0d
 		}
 		{
 			id: "49959F21A97EF8C4"
@@ -78,8 +58,8 @@
 				type: "checkmark"
 			}]
 			title: "Tier 2 Quick/Ultra Ball"
-			x: 0.0d
-			y: 7.0d
+			x: -9.5d
+			y: 3.5d
 		}
 		{
 			id: "23F50D9CEA93A9F4"
@@ -88,18 +68,20 @@
 				item: "gtceu:quantum_processor_mainframe"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 5.5d
+			title: "Absolute PokeChip"
+			x: -11.0d
+			y: 3.5d
 		}
 		{
 			id: "7A6958E47A3C55F2"
+			size: 2.0d
 			tasks: [{
 				id: "7AD72ADF7510568F"
 				title: "Custom PokeBalls?"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: -1.5d
+			x: -13.0d
+			y: -0.5d
 		}
 		{
 			id: "7673FACAE211DE0F"
@@ -108,8 +90,9 @@
 				item: "gtceu:micro_processor_computer"
 				type: "item"
 			}]
-			x: 0.0d
-			y: -8.5d
+			title: "Intermediate PokeChip"
+			x: -11.0d
+			y: -4.5d
 		}
 		{
 			id: "1C1314B085202BD3"
@@ -118,8 +101,9 @@
 				item: "gtceu:micro_processor_mainframe"
 				type: "item"
 			}]
-			x: 5.0d
-			y: -5.5d
+			title: "Advanced Pokechip"
+			x: -11.0d
+			y: -2.0d
 		}
 		{
 			id: "6024C450699BED20"
@@ -128,8 +112,9 @@
 				item: "gtceu:nano_processor_mainframe"
 				type: "item"
 			}]
-			x: 5.0d
-			y: 2.0d
+			title: "Excellent PokeChip"
+			x: -11.0d
+			y: 1.0d
 		}
 		{
 			id: "2E239AE13C319B01"
@@ -138,9 +123,176 @@
 				item: "gtceu:crystal_processor_mainframe"
 				type: "item"
 			}]
+			title: "Perfected PokeChip"
+			x: -11.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2B031EB4F14D06CA"]
+			id: "46CCCF90B803A4CD"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "120B0A4FE1EE99D5"
+				title: "Tier 1 Great Ball"
+				type: "checkmark"
+			}]
 			x: -5.0d
-			y: 2.0d
+			y: -18.5d
+		}
+		{
+			dependencies: ["0DD64D7E18936D64"]
+			id: "186C94C5E7C9E011"
+			tasks: [{
+				id: "4E574C1BAB685DF1"
+				title: "Type Callibrated Capture Core"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: -13.5d
+		}
+		{
+			id: "741FE44805D3B1DE"
+			tasks: [{
+				id: "3F7DDDD3B3AD761A"
+				title: "HV Field Emitter"
+				type: "checkmark"
+			}]
+			x: -9.0d
+			y: -11.5d
+		}
+		{
+			id: "531AA851A1D358A1"
+			tasks: [{
+				id: "7ED759B7722618A7"
+				title: "Basic Capture Frame"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: -13.5d
+		}
+		{
+			id: "473D0C0853B48467"
+			tasks: [{
+				id: "4F333D0D1A022A77"
+				title: "HV Circuit"
+				type: "checkmark"
+			}]
+			x: -7.0d
+			y: -11.5d
+		}
+		{
+			dependencies: [
+				"186C94C5E7C9E011"
+				"3578A83106CF4268"
+			]
+			id: "2B031EB4F14D06CA"
+			shape: "square"
+			tasks: [{
+				id: "1C1DB246EBC7239D"
+				title: "Cleanroom Pokessembler"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -15.5d
+		}
+		{
+			dependencies: [
+				"473D0C0853B48467"
+				"531AA851A1D358A1"
+				"741FE44805D3B1DE"
+			]
+			id: "0DD64D7E18936D64"
+			shape: "square"
+			tasks: [{
+				id: "75B62A1047B34F8C"
+				title: "Pokessembler"
+				type: "checkmark"
+			}]
+			x: -8.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["1A5CDA17A8415E28"]
+			id: "3578A83106CF4268"
+			tasks: [{
+				id: "10D1DA638C955E73"
+				title: "Capture Stable Type Specific Pokeball Lid"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["3C512FCD5B53CD00"]
+			id: "1A5CDA17A8415E28"
+			shape: "square"
+			tasks: [{
+				id: "6CE7AFC7BCF0AC85"
+				title: "Chemical Bath"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["24B9E3B5DBC6076E"]
+			id: "3C512FCD5B53CD00"
+			tasks: [{
+				id: "30179F25FDD1FA03"
+				title: "Stable Liquid Gem"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["006327240033FF50"]
+			id: "24B9E3B5DBC6076E"
+			shape: "square"
+			tasks: [{
+				id: "40F46003218A2CB6"
+				title: "HV Centrifuge"
+				type: "checkmark"
+			}]
+			title: "HV Thermal Centrifuge"
+			x: 2.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["4CDCFD78756B8736"]
+			id: "006327240033FF50"
+			tasks: [{
+				id: "3305A23FD8567521"
+				title: "Unstable Liquid Gem"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["28567B09D8F54D48"]
+			id: "4CDCFD78756B8736"
+			shape: "square"
+			tasks: [{
+				id: "37F40F931C3E9085"
+				title: "Fluid Extractor"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -11.5d
+		}
+		{
+			id: "28567B09D8F54D48"
+			tasks: [{
+				id: "1DCADA2ADC221212"
+				title: "Gem"
+				type: "checkmark"
+			}]
+			title: "PokeGem"
+			x: -3.0d
+			y: -11.5d
 		}
 	]
-	title: "Upgradeable Pokeballs? (HV Tier+)"
+	title: "Upgraded Pokeballs - HV to UV"
 }

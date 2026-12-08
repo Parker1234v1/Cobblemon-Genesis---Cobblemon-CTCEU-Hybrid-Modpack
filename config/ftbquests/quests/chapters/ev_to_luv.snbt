@@ -43,6 +43,26 @@
 			x: -18.0d
 			y: -14.5d
 		}
+		{
+			id: "753B083A51C0B644"
+			tasks: [{
+				id: "7464571DA49708B6"
+				title: "Upgradeable PokeBalls?"
+				type: "checkmark"
+			}]
+			x: -18.0d
+			y: -17.5d
+		}
+		{
+			id: "69069DA470F32454"
+			tasks: [{
+				id: "6117210A2331BBD8"
+				title: "Underwater Travel?"
+				type: "checkmark"
+			}]
+			x: -21.0d
+			y: -14.5d
+		}
 	]
 	title: "The Factory Must Grow (Release 3)"
 }

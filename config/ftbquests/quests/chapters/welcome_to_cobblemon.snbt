@@ -9,66 +9,149 @@
 	quest_links: [ ]
 	quests: [
 		{
-			id: "67608A2A75A56AE4"
+			dependencies: ["3BA3CBF5DE9CCB60"]
+			id: "0CE64DDBD4B30DB1"
+			size: 1.15d
 			tasks: [{
-				id: "69CF0A5ED6387EBA"
-				title: "Cobblemon Progression"
+				id: "7DA784D2269659A7"
+				title: "Choose your First Pokemon!"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: 0.0d
+			x: -1.875d
+			y: -12.5d
 		}
 		{
-			id: "769DF63BFF2950BB"
+			dependencies: ["3BA3CBF5DE9CCB60"]
+			id: "78865309F9A0F9C1"
+			size: 1.15d
 			tasks: [{
-				id: "0EB586943AF26F0F"
-				item: "minecraft:oak_log"
-				type: "item"
+				id: "0B6E3A2318F62B3B"
+				title: "Gym Challenge"
+				type: "checkmark"
 			}]
-			title: "Choose your Starter!"
-			x: 0.0d
-			y: -4.5d
-		}
-		{
-			id: "22C04F03ED85F2C3"
-			tasks: [{
-				id: "061417FE02B10A82"
-				item: "minecraft:oak_log"
-				type: "item"
-			}]
-			title: "Apricorns"
-			x: 4.0d
+			x: -4.5d
 			y: -8.0d
 		}
 		{
-			id: "216FB61A696A5D3A"
+			dependencies: ["3BA3CBF5DE9CCB60"]
+			id: "369EC049E245BD73"
+			size: 1.15d
 			tasks: [{
-				id: "32ED33330FDC03A8"
-				title: "Natures?"
+				id: "2FC73AAB9AB7B0A7"
+				item: "cobblemon:poke_ball"
+				type: "item"
+			}]
+			title: "Evolutions"
+			x: -3.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3BA3CBF5DE9CCB60"]
+			id: "0704B9F0869D8D73"
+			size: 1.15d
+			tasks: [{
+				id: "57209AA0B9517D80"
+				title: "Pokedex"
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: 4.0d
+			y: -13.0d
 		}
 		{
-			id: "51F8F55937608F4C"
+			dependencies: ["3BA3CBF5DE9CCB60"]
+			id: "7B2F8F094FB1BABC"
+			size: 1.15d
 			tasks: [{
-				id: "742C4C0A9606084F"
-				title: "EV's?"
+				id: "65B236085AFAE953"
+				title: "Apricorns and Berries"
+				type: "checkmark"
+			}]
+			title: "CobbleCrops"
+			x: 3.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3BA3CBF5DE9CCB60"]
+			id: "27E17A901A121C06"
+			size: 1.15d
+			tasks: [{
+				id: "5DF8FD0079AA4337"
+				title: "Regional Forms"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3BA3CBF5DE9CCB60"]
+			id: "7DA636F4D9AA95CF"
+			size: 1.15d
+			tasks: [{
+				id: "3C6FCEEE3C70645F"
+				title: "Fossils"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3BA3CBF5DE9CCB60"]
+			id: "0949723B88C705D3"
+			size: 1.15d
+			tasks: [{
+				id: "68F653035E71C2BA"
+				title: "Level Caps"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			id: "3BA3CBF5DE9CCB60"
+			size: 1.15d
+			tasks: [{
+				id: "1D4185D518EA494F"
+				title: "Welcome to Cobblemon"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3BA3CBF5DE9CCB60"]
+			id: "4897ABB76F0B98C3"
+			size: 1.15d
+			tasks: [{
+				id: "6210CC067619E52B"
+				title: "PokeGuide"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3BA3CBF5DE9CCB60"]
+			id: "62279E847FE453F5"
+			size: 1.15d
+			tasks: [{
+				id: "2006F9975E889794"
+				title: "PokeMachines?"
+				type: "checkmark"
+			}]
+			x: 1.875d
+			y: -12.5d
+		}
+		{
+			dependencies: ["3BA3CBF5DE9CCB60"]
+			id: "523A4D30BD8F20F0"
+			size: 1.15d
+			tasks: [{
+				id: "0A48F99DFB350B57"
+				title: "Treasure Hunts?"
 				type: "checkmark"
 			}]
 			x: 4.0d
-			y: 4.0d
-		}
-		{
-			id: "24BBC4A598C9FE86"
-			tasks: [{
-				id: "39CA141C76F80EAA"
-				title: "IV's?"
-				type: "checkmark"
-			}]
-			x: 8.0d
-			y: 4.0d
+			y: -9.5d
 		}
 	]
 	title: "Welcome to Cobblemon!"
